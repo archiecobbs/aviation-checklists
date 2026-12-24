@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Jolene Checklist",
     "makeAndModel": "Beechcraft Sierra",
-    "aircraftInfo": "N6703P $Revision: 1665 $"
+    "aircraftInfo": "N6703P $Revision: 1673 $"
   },
   "groups": [
 
@@ -1215,6 +1215,11 @@
           "prompt": "FINAL CHECKS",
           "type": "ITEM_TITLE"
         },
+            {
+              "prompt": "Abort Point",
+              "expectation": "ESTABLISHED",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
             {
               "prompt": "Seat Belts",
               "expectation": "CHECK",
