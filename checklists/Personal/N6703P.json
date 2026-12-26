@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Jolene Checklist",
     "makeAndModel": "Beechcraft Sierra",
-    "aircraftInfo": "N6703P $Revision: 1675 $"
+    "aircraftInfo": "N6703P $Revision: 1676 $"
   },
   "groups": [
 
@@ -879,7 +879,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Avoid rapid throttle change, RPM < 1000, high RPM + low MP",
+              "prompt": "Avoid rapid throttle change, RPM < 1000, or high RPM + low MP",
               "type": "ITEM_PLAINTEXT",
               "indent": 1
             },
@@ -889,18 +889,13 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "If used, disconnect external power and turn Alternator ON",
-              "type": "ITEM_PLAINTEXT",
-              "indent": 1
-            },
-            {
               "prompt": "Oil Pressure",
               "expectation": "ABOVE RED WITHIN 30s",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
               "prompt": "Ammeter",
-              "expectation": "CHARGING NORMALLY",
+              "expectation": "POSITIVE/CHARGING",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ],
@@ -1284,13 +1279,12 @@
               "prompt": "Angle of Attack",
               "expectation": "BLUE CIRCLE",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            }
-          ],
-          "completionAction": "ACTION_GO_TO_NEXT_CHECKLIST"
-        },
+            },
+
         {
-          "title": "AT 500' AGL",
-          "items": [
+          "prompt": "AT 500' AGL",
+          "type": "ITEM_TITLE"
+        },
             {
               "prompt": "Power Setting",
               "expectation": "25\" AND 2500 RPM",
@@ -1329,7 +1323,7 @@
             },
             {
               "prompt": "Alternator Warning Device",
-              "expectation": "ENABLE",
+              "expectation": "ENABLED",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
 
@@ -1667,6 +1661,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Alternator Warning Device",
+              "expectation": "OFF",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
               "prompt": "Landing and Taxi Lights",
               "expectation": "AS REQUIRED",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -1926,7 +1925,7 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
-              "prompt": "Battery Switch",
+              "prompt": "Battery Switch (ONLY)",
               "expectation": "ON",
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
@@ -1967,7 +1966,12 @@
             },
             {
               "prompt": "Alternator Switch",
-              "expectation": "ON, CHECK FOR CHARGING",
+              "expectation": "ON",
+              "type": "ITEM_CHALLENGE_RESPONSE"
+            },
+            {
+              "prompt": "Ammeter",
+              "expectation": "POSITIVE/CHARGING",
               "type": "ITEM_CHALLENGE_RESPONSE"
             }
           ]
