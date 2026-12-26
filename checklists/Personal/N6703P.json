@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Jolene Checklist",
     "makeAndModel": "Beechcraft Sierra",
-    "aircraftInfo": "N6703P $Revision: 1673 $"
+    "aircraftInfo": "N6703P $Revision: 1675 $"
   },
   "groups": [
 
@@ -879,6 +879,11 @@
               "type": "ITEM_CHALLENGE_RESPONSE"
             },
             {
+              "prompt": "Avoid rapid throttle change, RPM < 1000, high RPM + low MP",
+              "type": "ITEM_PLAINTEXT",
+              "indent": 1
+            },
+            {
               "prompt": "Mixture",
               "expectation": "JUST ABOVE THE BUMP",
               "type": "ITEM_CHALLENGE_RESPONSE"
@@ -897,14 +902,6 @@
               "prompt": "Ammeter",
               "expectation": "CHARGING NORMALLY",
               "type": "ITEM_CHALLENGE_RESPONSE"
-            },
-            {
-              "prompt": "CAUTION",
-              "type": "ITEM_TITLE"
-            },
-            {
-              "prompt": "Detuning of the counterweight system of the engine can occur by rapid throttle operation, high RPM and low manifold pressure, or propeller feathering.",
-              "type": "ITEM_PLAINTEXT"
             }
           ],
           "completionAction": "ACTION_GO_TO_NEXT_CHECKLIST"
